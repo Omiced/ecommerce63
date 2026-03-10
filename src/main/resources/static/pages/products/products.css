@@ -1,0 +1,13 @@
+section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    place-items: center;
+}
+
+/*selectores css
+    .nombreDeClase
+    #nombreId
+    nombreEtiqueta
+    [data-att]
+
+*/
